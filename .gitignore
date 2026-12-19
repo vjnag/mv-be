@@ -1,0 +1,16 @@
+# Ignore massive datasets and temporary folders
+drive/
+mvbe_external/
+mvbe_checkpoints/
+.config/
+sample_data/
+
+# Ignore generic model weights and data files
+*.csv
+*.pt
+*.pkl
+*.npz
+
+# Explicitly whitelist ONLY the final performance tables
+!mvbe_inference_time_cpu_comparison.csv
+!mvbe_paired_statistical_tests.csv
